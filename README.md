@@ -24,13 +24,9 @@
   <img src="https://img.shields.io/badge/ArgoCD-%23EF7B4D.svg?style=for-the-badge&logo=argocd&logoColor=white" alt="ArgoCD" />
   <img src="https://img.shields.io/badge/Prometheus-%23E6522C.svg?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
   <img src="https://img.shields.io/badge/Grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/Loki-%23008080.svg?style=for-the-badge&logo=grafana&logoColor=white" alt="Loki" />
   <img src="https://img.shields.io/badge/Trivy-%23190482.svg?style=for-the-badge&logo=aquasecurity&logoColor=white" alt="Trivy" />
   <img src="https://img.shields.io/badge/Checkov-%23FF6B6B.svg?style=for-the-badge&logo=checkov&logoColor=white" alt="Checkov" />
-  <img src="https://img.shields.io/badge/Cosign-%23326CE5.svg?style=for-the-badge&logo=sigstore&logoColor=white" alt="Cosign" />
-  <img src="https://img.shields.io/badge/OPA-%23E6522C.svg?style=for-the-badge&logo=open-policy-agent&logoColor=white" alt="OPA" />
   <img src="https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/Bash-%234EAA25.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
@@ -64,9 +60,6 @@ Check out my <a href="https://github.com/faiz425?tab=repositories">GitHub profil
 <p align="center">
   <a href="https://linkedin.com/in/faizanakbar554">
     <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:faizanakbar554@gmail.com">
-    <img src="https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/faiz425">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>

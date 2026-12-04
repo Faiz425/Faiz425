@@ -39,7 +39,7 @@
 
 | Project | Description |
 |---------|-------------|
-| **[FinGuard EKS Platform](https://github.com/faiz425/FinGuard-EKS)** | Production-grade EKS platform: 12 Terraform modules, dual-pipeline GitHub Actions, ArgoCD GitOps, full observability, zero NAT Gateway/ALB |
+| **[FinGuard EKS Platform](https://github.com/faiz425/FinGuard-EKS)** | AWS EKS DevSecOps platform hosting a financial fraud simulation application: modular Terraform, dual GitHub Actions pipelines, Argo CD GitOps, vulnerability scanning, Cosign image signing, private ingress, TLS, encrypted EBS storage and Prometheus/Grafana observability. Validated on AWS with a standalone local demo.
 | **[ThreatLens Platform](https://github.com/faiz425/threatlens-platform)** | Security-focused threat intelligence platform with containerized deployment |
 | **[WordPress on Terraform](https://github.com/faiz425/wordpress-terraform)** | Scalable WordPress infrastructure on AWS using Terraform modules |
 | **[EC2 Cloud-Init Assignment](https://github.com/faiz425/ec2-cloud-init-assignment)** | Automated EC2 provisioning with Cloud-init for repeatable instance initialization |
